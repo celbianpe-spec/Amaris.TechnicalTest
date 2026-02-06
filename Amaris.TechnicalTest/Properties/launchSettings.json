@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "Amaris.TechnicalTest": {
+      "commandName": "Project",
+      "commandLineArgs": "",
+      "launchBrowser": false,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      }
+    }
+  }
+}
